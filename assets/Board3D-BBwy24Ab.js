@@ -1,4 +1,4 @@
-import{r as rt,g as Fy,j as mt,C as Oy}from"./index-CsCnIfMW.js";/**
+import{r as rt,g as Fy,j as mt,C as Oy}from"./index-C3II29-M.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
